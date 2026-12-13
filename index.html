@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FIT+ — Smarter Health Monitoring. All in One Device.</title>
+<meta name="description" content="FIT+ is a wearable health-monitoring device worn on the upper arm. It tracks heart rate, blood oxygen (SpO₂) and skin temperature, then sends the data to mobile and desktop apps where machine learning highlights unusual patterns." />
+<meta property="og:title" content="FIT+ — Flexible Integrated Tracker" />
+<meta property="og:description" content="One wearable device. Three health indicators. A clearer picture of your health." />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/png" href="assets/fitplus-mark.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="FIT+ home">
+      <img src="assets/fitplus-logo.png" alt="FIT+ logo" width="631" height="417" />
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#problem">The problem</a>
+      <a href="#how">How it works</a>
+      <a href="#insights">Insights</a>
+      <a href="#who">Who it is for</a>
+    </nav>
+    <a class="btn btn-small" href="#how">See how it works</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Flexible Integrated Tracker</p>
+        <h1>Smarter health monitoring.<br /><span class="accent">All in one device.</span></h1>
+        <p class="lead">
+          FIT+ is a wearable that sits comfortably around your upper arm and keeps
+          track of three important health indicators. It sends the readings
+          wirelessly to mobile and desktop apps, where machine learning looks for
+          unusual patterns that may need attention.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#how">How FIT+ works</a>
+          <a class="btn btn-ghost" href="#problem">The problem we fix</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Worn on the upper arm</li>
+          <li>No screen to charge or read</li>
+          <li>Mobile and desktop apps</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="device-tile">
+          <svg viewBox="44 26 256 206" class="device-art" role="img" aria-label="Drawing of the FIT+ band worn on an upper arm">
+            <defs>
+              <linearGradient id="podGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2c2c33" />
+                <stop offset="1" stop-color="#0b0b0e" />
+              </linearGradient>
+              <linearGradient id="strapGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#26262c" />
+                <stop offset="1" stop-color="#101014" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="170" cy="206" rx="96" ry="11" fill="rgba(12,12,15,.07)" />
+            <g transform="rotate(-14 170 128)">
+              <ellipse cx="170" cy="128" rx="108" ry="62" fill="rgba(12,12,15,.035)" />
+              <ellipse cx="170" cy="128" rx="98" ry="54" fill="none" stroke="url(#strapGrad)" stroke-width="27" />
+              <ellipse cx="170" cy="128" rx="111.5" ry="67.5" fill="none" stroke="#0b0b0e" stroke-width="2" opacity=".18" />
+              <ellipse cx="170" cy="128" rx="84.5" ry="40.5" fill="none" stroke="#fff" stroke-width="2" opacity=".22" />
+              <path d="M76 132a98 54 0 0 0 62 43" fill="none" stroke="#3d3d46" stroke-width="3" stroke-linecap="round" opacity=".55" />
+              <path d="M96 96a98 54 0 0 1 60-22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".14" />
+              <rect x="116" y="46" width="112" height="64" rx="20" fill="url(#podGrad)" />
+              <rect x="116" y="46" width="112" height="64" rx="20" fill="none" stroke="#000" opacity=".5" />
+              <circle cx="142" cy="78" r="11" fill="none" stroke="#f4f4f6" stroke-width="2" opacity=".85" />
+              <circle cx="142" cy="78" r="4.5" fill="#c4161c" />
+              <path d="M164 84h6l4-11 5 18 4-11h14" fill="none" stroke="#8b8b95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="213" cy="61" r="3" fill="#3a3a42" />
+            </g>
+          </svg>
+          <p class="device-caption">Worn on the upper arm</p>
+        </div>
+
+        <div class="dash">
+          <div class="dash-head">
+            <span class="dash-title">Today</span>
+            <span class="pill pill-live"><i></i> Live</span>
+          </div>
+          <div class="dash-rings">
+            <div class="ring ring-hr" style="--p:78">
+              <div class="ring-inner"><strong>72</strong><span>bpm</span></div>
+            </div>
+            <div class="ring ring-spo2" style="--p:98">
+              <div class="ring-inner"><strong>98</strong><span>% SpO₂</span></div>
+            </div>
+            <div class="ring ring-temp" style="--p:64">
+              <div class="ring-inner"><strong>36.4</strong><span>°C</span></div>
+            </div>
+          </div>
+          <div class="dash-alert">
+            <span class="alert-icon">!</span>
+            <span><strong>Pattern noticed</strong> Skin temperature rose 0.6 °C above your usual range.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS -->
+  <section class="metrics" aria-label="What FIT+ measures">
+    <div class="wrap metric-grid">
+      <article class="metric reveal">
+        <span class="metric-icon">&#9829;</span>
+        <h3>Heart Rate</h3>
+        <p>Measures the user&rsquo;s heart rate while the device is worn.</p>
+      </article>
+      <article class="metric reveal">
+        <span class="metric-icon">O&#8322;</span>
+        <h3>Blood Oxygen (SpO₂)</h3>
+        <p>Measures blood oxygen saturation.</p>
+      </article>
+      <article class="metric reveal">
+        <span class="metric-icon">&#8451;</span>
+        <h3>Skin Temperature</h3>
+        <p>Monitors changes in skin temperature.</p>
+      </article>
+      <article class="metric reveal">
+        <span class="metric-icon">ML</span>
+        <h3>Pattern Analysis</h3>
+        <p>Machine learning points out unusual changes in your readings.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section" id="problem">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow">The problem</p>
+        <h2>Watching your health every day is harder than it should be.</h2>
+        <p>
+          Monitoring health indicators regularly can be a challenge, especially for
+          people who need continuous observation of their health.
+        </p>
+        <p>
+          Many existing solutions focus on single measurements, or spread health
+          information across different devices and platforms. This makes it
+          difficult to follow several indicators together and to keep track of
+          changes over time.
+        </p>
+        <p>
+          Finding unusual changes in readings often means that users or caregivers
+          must review the collected data again and again.
+        </p>
+      </div>
+      <div class="card-fix reveal">
+        <h3>What FIT+ does about it</h3>
+        <ul class="checks">
+          <li>Combines multiple health indicators in one wearable device.</li>
+          <li>Makes continuous health monitoring easier and more convenient.</li>
+          <li>Gives one central place to view and track readings.</li>
+          <li>Uses machine learning to identify unusual patterns in the data.</li>
+          <li>Supports users, caregivers and healthcare professionals through connected apps.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-soft" id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Health data in, clear insights out.</h2>
+        <p class="sub">
+          FIT+ combines wearable hardware, wireless communication and intelligent
+          data analysis to give a simple health-monitoring experience.
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Health data collection</h3>
+            <p>
+              The device is worn around the upper arm. Its integrated sensors
+              collect heart rate, blood oxygen (SpO₂) and skin temperature.
+            </p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Data processing</h3>
+            <p>
+              The microcontroller processes the sensor readings and prepares the
+              collected information for transmission.
+            </p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <div>
+            <h3>Wireless communication</h3>
+            <p>
+              The device sends the readings wirelessly to the connected
+              application. There is no screen on the wearable, so the arm stays free.
+            </p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">04</span>
+          <div>
+            <h3>Monitoring and analysis</h3>
+            <p>
+              The mobile and desktop applications display and organize the
+              readings. Machine learning analyzes the data to identify unusual
+              patterns and changes.
+            </p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">05</span>
+          <div>
+            <h3>Health insights</h3>
+            <p>
+              Users and caregivers review measurements and follow changes over
+              time, so they can notice potential health concerns earlier.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="section dark" id="insights">
+    <div class="wrap dark-grid">
+      <div class="reveal">
+        <p class="eyebrow eyebrow-light">Machine learning</p>
+        <h2>Readings become insight.</h2>
+        <p class="sub sub-light">
+          FIT+ collects readings, then uses machine learning to look for changes
+          that do not match your normal range. Instead of checking a chart every
+          hour, users and caregivers see a clear signal when something may need
+          attention.
+        </p>
+        <a class="btn btn-light" href="#who">Who FIT+ is for</a>
+      </div>
+      <div class="insight-panel reveal">
+        <p class="panel-label">Detected patterns</p>
+        <ul class="insight-list">
+          <li><span>Heart rate trend</span><em>Rising at rest</em></li>
+          <li><span>SpO₂</span><em>Within range</em></li>
+          <li><span>Skin temperature</span><em>Above usual</em></li>
+          <li><span>Data coverage</span><em>Continuous</em></li>
+        </ul>
+        <p class="panel-note">
+          Examples only. FIT+ shows patterns in the data. It does not give a
+          medical diagnosis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="section" id="who">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Who it is for</p>
+        <h2>A practical monitoring tool for people who need it.</h2>
+      </div>
+      <div class="who-grid">
+        <article class="who reveal"><h3>Athletes</h3><p>Follow recovery and load with continuous readings during training.</p></article>
+        <article class="who reveal"><h3>Elderly individuals</h3><p>Keep an eye on key indicators without a daily routine of separate devices.</p></article>
+        <article class="who reveal"><h3>People with chronic conditions</h3><p>Track changes over time and share a clearer record with a care team.</p></article>
+        <article class="who reveal"><h3>Healthcare professionals</h3><p>Review organized readings from connected apps and spot patterns sooner.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner reveal">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Questions about FIT+?</h2>
+        <p class="sub">
+          For partnerships, events and technical questions, open the project on
+          GitHub and start a conversation there.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn" href="https://github.com/fnasr74/fitplus-website" target="_blank" rel="noopener">
+          View FIT+ on GitHub
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/fnasr74/fitplus-website/issues" target="_blank" rel="noopener">
+          Send a message
+        </a>
+        <p class="contact-link">github.com/fnasr74/fitplus-website</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-inner reveal">
+      <img class="cta-mark" src="assets/fitplus-mark.png" alt="" width="632" height="418" />
+      <h2>One device. Multiple health indicators.<br />A clearer picture of your health.</h2>
+      <p class="sub">FIT+ — Flexible Integrated Tracker.</p>
+      <a class="btn" href="#top">Back to top</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img class="footer-logo" src="assets/fitplus-logo.png" alt="FIT+ logo" width="631" height="417" />
+    <p class="footer-note">
+      FIT+ is a health-monitoring device for awareness and tracking. It is not a
+      substitute for professional medical advice.
+    </p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#contact">Contact</a>
+      <a href="#problem">The problem</a>
+      <a href="#how">How it works</a>
+      <a href="#insights">Insights</a>
+      <a href="#who">Who it is for</a>
+      <a href="https://github.com/fnasr74/fitplus-website" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

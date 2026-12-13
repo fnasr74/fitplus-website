@@ -1,0 +1,5 @@
+.DS_Store
+.cloud-attachments/
+.freebuff/
+.vercel/
+node_modules/
