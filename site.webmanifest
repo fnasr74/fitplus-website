@@ -1,0 +1,12 @@
+{
+  "name": "FIT+ — Flexible Integrated Tracker",
+  "short_name": "FIT+",
+  "icons": [
+    { "src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#f6f5f4",
+  "background_color": "#f6f5f4",
+  "display": "browser",
+  "start_url": "./"
+}
